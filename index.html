@@ -1,316 +1,319 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2822
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Epic of Gilgamesh | Student Review Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --clay: #1c1815;
+            --sand: #f4e4bc;
+        }
+        body {
+            font-family: 'Lora', serif;
+            background-color: #0d0b0a;
+            color: #e5e7eb;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .nav-font {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.1em;
+        }
+        .text-gold { color: var(--gold); }
+        .bg-clay { background-color: var(--clay); }
+        .border-gold { border-color: var(--gold); }
 
-\f0\fs24 \cf0 <!DOCTYPE html>\
-<html lang="en">\
-<head>\
-    <meta charset="UTF-8">\
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
-    <title>Gilgamesh: The First Hero | Canva Optimized</title>\
-    <script src="https://cdn.tailwindcss.com"></script>\
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">\
-    <style>\
-        :root \{\
-            --ancient-gold: #d4af37;\
-            --clay-dark: #1c1815;\
-            --clay-light: #2c2420;\
-            --accent-red: #8b0000;\
-        \}\
-        \
-        body \{\
-            font-family: 'Lora', serif;\
-            background-color: #0f0d0c;\
-            color: #e5e7eb;\
-            scroll-behavior: smooth;\
-            overflow-x: hidden;\
-        \}\
-\
-        h1, h2, h3, .nav-font \{\
-            font-family: 'Cinzel', serif;\
-            letter-spacing: 0.1em;\
-        \}\
-\
-        /* Hero Section with Parallax-like feel for Canva */\
-        .hero-banner \{\
-            background: linear-gradient(to bottom, rgba(15, 13, 12, 0.2), rgba(15, 13, 12, 1)), \
-                        url('https://images.unsplash.com/photo-1608447714925-599deeb5a682?auto=format&fit=crop&q=80&w=2000');\
-            background-size: cover;\
-            background-position: center;\
-            background-attachment: scroll; /* Better for mobile/embeds */\
-        \}\
-\
-        .gold-border \{ border: 1px solid var(--ancient-gold); \}\
-        .gold-text \{ color: var(--ancient-gold); \}\
-        .bg-clay-card \{ background-color: var(--clay-light); \}\
-\
-        /* Smooth Section Transitions */\
-        section \{\
-            padding: 80px 20px;\
-            border-bottom: 1px solid rgba(212, 175, 55, 0.1);\
-        \}\
-\
-        /* Improved Flashcards for Mobile/Embed */\
-        .card-container \{\
-            perspective: 1000px;\
-            height: 250px;\
-            cursor: pointer;\
-        \}\
-        .card-inner \{\
-            position: relative;\
-            width: 100%;\
-            height: 100%;\
-            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);\
-            transform-style: preserve-3d;\
-        \}\
-        .card-container.is-flipped .card-inner \{ transform: rotateY(180deg); \}\
-        .card-face \{\
-            position: absolute;\
-            width: 100%;\
-            height: 100%;\
-            backface-visibility: hidden;\
-            display: flex;\
-            align-items: center;\
-            justify-content: center;\
-            padding: 20px;\
-            border-radius: 12px;\
-            border: 2px solid var(--ancient-gold);\
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);\
-        \}\
-        .card-front \{ background: var(--clay-dark); color: var(--ancient-gold); font-size: 1.5rem; font-weight: bold; \}\
-        .card-back \{ background: var(--ancient-gold); color: #000; transform: rotateY(180deg); text-align: center; font-weight: 600; \}\
-\
-        /* Quiz Styling */\
-        .quiz-btn \{\
-            background: rgba(255,255,255,0.05);\
-            border: 1px solid rgba(212, 175, 55, 0.3);\
-            transition: all 0.3s ease;\
-        \}\
-        .quiz-btn:hover \{\
-            background: rgba(212, 175, 55, 0.2);\
-            border-color: var(--ancient-gold);\
-        \}\
-\
-        /* Floating Nav for Single Page Scroll */\
-        .floating-nav \{\
-            position: fixed;\
-            bottom: 20px;\
-            right: 20px;\
-            z-index: 100;\
-        \}\
-    </style>\
-</head>\
-<body>\
-\
-    <!-- Header / Nav -->\
-    <nav class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b border-gold/30 py-4 px-8 flex justify-between items-center">\
-        <div class="text-2xl font-black text-gold nav-font">GILGAMESH</div>\
-        <div class="hidden lg:flex space-x-8 text-xs font-bold tracking-tighter uppercase">\
-            <a href="#about" class="hover:text-gold transition">The Epic</a>\
-            <a href="#journey" class="hover:text-gold transition">Hero's Journey</a>\
-            <a href="#themes" class="hover:text-gold transition">Themes</a>\
-            <a href="#study" class="hover:text-gold transition">Study Hub</a>\
-        </div>\
-    </nav>\
-\
-    <!-- Hero Section -->\
-    <header class="hero-banner min-h-[90vh] flex items-center justify-center text-center px-6">\
-        <div class="max-w-4xl">\
-            <p class="gold-text nav-font text-xl mb-4 tracking-[0.3em]">The King of Uruk</p>\
-            <h1 class="text-6xl md:text-9xl font-black mb-8 drop-shadow-2xl">ETERNAL LEGACY</h1>\
-            <p class="text-xl md:text-2xl italic text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">\
-                "He who has seen the deep, I will make known to the lands."\
-            </p>\
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">\
-                <a href="#journey" class="px-10 py-4 bg-gold text-black font-bold nav-font hover:bg-white transition duration-300">Explore the Journey</a>\
-                <a href="#study" class="px-10 py-4 border border-gold text-gold font-bold nav-font hover:bg-gold hover:text-black transition duration-300">Quick Review</a>\
-            </div>\
-        </div>\
-    </header>\
-\
-    <!-- Content Sections -->\
-    <main class="max-w-6xl mx-auto">\
-        \
-        <!-- About Section -->\
-        <section id="about" class="grid lg:grid-cols-2 gap-16 items-center">\
-            <div>\
-                <h2 class="text-4xl gold-text mb-6">A Story Carved in Clay</h2>\
-                <p class="text-lg text-gray-300 mb-6 leading-relaxed">\
-                    Discovered in the ruins of the Library of Ashurbanipal, this ancient Mesopotamian text pre-dates the Bible and the Odyssey. It isn't just a myth; it's the first recorded human struggle against the inevitability of death.\
-                </p>\
-                <div class="space-y-4">\
-                    <div class="bg-clay-card p-6 rounded-lg border-l-4 border-gold">\
-                        <h4 class="gold-text font-bold mb-1">Cuneiform Origins</h4>\
-                        <p class="text-sm italic">Written 4,000 years ago on wedge-shaped tablets.</p>\
-                    </div>\
-                    <div class="bg-clay-card p-6 rounded-lg border-l-4 border-gold">\
-                        <h4 class="gold-text font-bold mb-1">The Historical King</h4>\
-                        <p class="text-sm italic">Based on a real ruler of Uruk around 2700 B.C.</p>\
-                    </div>\
-                </div>\
-            </div>\
-            <div class="relative group">\
-                <div class="absolute -inset-1 bg-gold rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>\
-                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800" class="relative rounded-lg shadow-2xl grayscale hover:grayscale-0 transition duration-500" alt="Artifact">\
-            </div>\
-        </section>\
-\
-        <!-- Hero's Journey Section -->\
-        <section id="journey">\
-            <div class="text-center mb-16">\
-                <h2 class="text-5xl gold-text mb-4">The Monomyth</h2>\
-                <p class="text-gray-400 uppercase tracking-widest text-sm">Tracing Gilgamesh through the Hero's Journey</p>\
-            </div>\
-            \
-            <div class="grid md:grid-cols-2 gap-8">\
-                <div class="p-8 bg-clay-card rounded-2xl border border-white/5">\
-                    <span class="text-gold text-4xl opacity-20 font-black">01</span>\
-                    <h3 class="text-2xl mt-4 mb-4 gold-text">Departure</h3>\
-                    <p class="text-gray-400">Gilgamesh leaves the walls of Uruk, crossing the threshold of safety into the wild Cedar Forest to defeat Humbaba. He seeks name-immortality through deeds.</p>\
-                </div>\
-                <div class="p-8 bg-clay-card rounded-2xl border border-white/5">\
-                    <span class="text-gold text-4xl opacity-20 font-black">02</span>\
-                    <h3 class="text-2xl mt-4 mb-4 gold-text">Initiation</h3>\
-                    <p class="text-gray-400">The Road of Trials involves the Bull of Heaven and the death of Enkidu. The ultimate "Abyss" is Gilgamesh's journey across the Waters of Death.</p>\
-                </div>\
-                <div class="p-8 bg-clay-card rounded-2xl border border-white/5">\
-                    <span class="text-gold text-4xl opacity-20 font-black">03</span>\
-                    <h3 class="text-2xl mt-4 mb-4 gold-text">The Boon</h3>\
-                    <p class="text-gray-400">Gilgamesh meets Utnapishtim. He fails the sleep test but gains the plant of youth\'97only to lose it to a serpent. He learns that literal immortality is impossible for man.</p>\
-                </div>\
-                <div class="p-8 bg-clay-card rounded-2xl border border-white/5">\
-                    <span class="text-gold text-4xl opacity-20 font-black">04</span>\
-                    <h3 class="text-2xl mt-4 mb-4 gold-text">The Return</h3>\
-                    <p class="text-gray-400">He returns to Uruk not as a god, but as a king who appreciates his city. He carves his story on the walls, achieving immortality through the word.</p>\
-                </div>\
-            </div>\
-        </section>\
-\
-        <!-- Interactive Study Hub -->\
-        <section id="study" class="bg-white/5 rounded-3xl p-10 my-10 border border-gold/10">\
-            <h2 class="text-4xl gold-text text-center mb-12">The Study Vault</h2>\
-            \
-            <!-- Flashcards -->\
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-20" id="cards-grid">\
-                <!-- Cards injected by JS -->\
-            </div>\
-\
-            <!-- Quiz -->\
-            <div class="max-w-2xl mx-auto">\
-                <div id="quiz-box" class="bg-black/40 p-10 rounded-xl border border-gold/20">\
-                    <!-- Quiz injected by JS -->\
-                </div>\
-            </div>\
-        </section>\
-\
-    </main>\
-\
-    <!-- Floating Back to Top -->\
-    <div class="floating-nav">\
-        <a href="#" class="w-12 h-12 bg-gold flex items-center justify-center rounded-full shadow-lg hover:scale-110 transition">\
-            <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>\
-        </a>\
-    </div>\
-\
-    <footer class="py-20 text-center text-gray-600 border-t border-white/5">\
-        <p class="nav-font gold-text text-sm mb-2">Designed for the Modern Scholar</p>\
-        <p>&copy; 2024 The Epic of Gilgamesh Study Guide</p>\
-    </footer>\
-\
-    <script>\
-        // Data\
-        const terms = [\
-            \{ t: "Uruk", d: "The ancient city-state ruled by Gilgamesh, famous for its walls." \},\
-            \{ t: "Enkidu", d: "The wild man created by Aruru to be Gilgamesh's equal." \},\
-            \{ t: "Shamhat", d: "The temple harlot who civilizes Enkidu." \},\
-            \{ t: "Siduri", d: "The barmaid at the edge of the world who gives Gilgamesh advice." \},\
-            \{ t: "Utnapishtim", d: "The survivor of the Great Flood and seeker of the plant of youth." \},\
-            \{ t: "Urshanabi", d: "The ferryman who crosses the Waters of Death." \}\
-        ];\
-\
-        const questions = [\
-            \{\
-                q: "What does the snake stealing the plant symbolize?",\
-                a: ["Renewal and the loss of youth", "The gods' jealousy", "Enkidu's betrayal", "The end of Uruk"],\
-                c: 0\
-            \},\
-            \{\
-                q: "What quality makes Gilgamesh two-thirds god?",\
-                a: ["His physical strength", "His divine parentage (Ninsun)", "His immortality", "His crown"],\
-                c: 1\
-            \},\
-            \{\
-                q: "How does the Epic end?",\
-                a: ["Gilgamesh becomes a god", "Uruk is destroyed", "Gilgamesh accepts his mortality and praises his city", "He dies in battle"],\
-                c: 2\
-            \}\
-        ];\
-\
-        // Init Cards\
-        const grid = document.getElementById('cards-grid');\
-        terms.forEach(item => \{\
-            const div = document.createElement('div');\
-            div.className = 'card-container';\
-            div.innerHTML = `\
-                <div class="card-inner">\
-                    <div class="card-face card-front nav-font uppercase text-center">$\{item.t\}</div>\
-                    <div class="card-face card-back">$\{item.d\}</div>\
-                </div>\
-            `;\
-            div.onclick = () => div.classList.toggle('is-flipped');\
-            grid.appendChild(div);\
-        \});\
-\
-        // Init Quiz\
-        let qIdx = 0;\
-        const quizBox = document.getElementById('quiz-box');\
-\
-        function renderQuiz() \{\
-            if(qIdx >= questions.length) \{\
-                quizBox.innerHTML = `\
-                    <div class="text-center">\
-                        <h3 class="text-3xl gold-text mb-4">Mastery Achieved!</h3>\
-                        <p class="text-gray-400 mb-6">You have traveled the path of the King.</p>\
-                        <button onclick="resetQuiz()" class="text-gold underline">Restart Assessment</button>\
-                    </div>\
-                `;\
-                return;\
-            \}\
-            const data = questions[qIdx];\
-            quizBox.innerHTML = `\
-                <div class="mb-6">\
-                    <p class="text-gold text-xs uppercase mb-2">Knowledge Check $\{qIdx+1\}/$\{questions.length\}</p>\
-                    <h3 class="text-2xl">$\{data.q\}</h3>\
-                </div>\
-                <div class="grid gap-3">\
-                    $\{data.a.map((ans, i) => `\
-                        <button onclick="check($\{i\})" class="quiz-btn w-full p-4 rounded-lg text-left">$\{ans\}</button>\
-                    `).join('')\}\
-                </div>\
-            `;\
-        \}\
-\
-        function check(idx) \{\
-            if(idx === questions[qIdx].c) \{\
-                qIdx++;\
-                renderQuiz();\
-            \} else \{\
-                const btns = quizBox.querySelectorAll('button');\
-                btns[idx].style.borderColor = '#ff4444';\
-                btns[idx].style.color = '#ff4444';\
-                setTimeout(() => renderQuiz(), 800);\
-            \}\
-        \}\
-\
-        function resetQuiz() \{\
-            qIdx = 0;\
-            renderQuiz();\
-        \}\
-\
-        renderQuiz();\
-    </script>\
-</body>\
-</html>}
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0d0b0a; }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+        /* Section Layouts */
+        section { min-height: 100vh; padding: 100px 20px; display: none; }
+        section.active { display: block; animation: fadeIn 0.8s ease-out; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero Image Overlay */
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1542125387-c7128488903c?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Flashcard Flip */
+        .card-container { perspective: 1000px; height: 280px; cursor: pointer; }
+        .card-inner {
+            position: relative; width: 100%; height: 100%;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .card-container.flipped .card-inner { transform: rotateY(180deg); }
+        .card-face {
+            position: absolute; width: 100%; height: 100%;
+            backface-visibility: hidden; display: flex;
+            align-items: center; justify-content: center;
+            padding: 30px; border-radius: 12px; border: 2px solid var(--gold);
+            text-align: center;
+        }
+        .card-front { background: var(--clay); color: var(--gold); font-size: 1.5rem; font-weight: bold; }
+        .card-back { background: var(--gold); color: #000; transform: rotateY(180deg); font-weight: 600; }
+
+        /* Journey Progress Bar */
+        .step-circle {
+            width: 40px; height: 40px; border-radius: 50%;
+            border: 2px solid var(--gold); display: flex;
+            align-items: center; justify-content: center;
+            background: #0d0b0a; z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/90 border-b border-gold/30 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-gold nav-font">GILGAMESH</div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest">
+                <button onclick="nav('home')" class="hover:text-gold transition">Overview</button>
+                <button onclick="nav('journey')" class="hover:text-gold transition">The Journey</button>
+                <button onclick="nav('themes')" class="hover:text-gold transition">Themes</button>
+                <button onclick="nav('study')" class="hover:text-gold transition">Study Hub</button>
+            </div>
+            <button class="md:hidden text-gold text-2xl" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-nav" class="fixed inset-0 bg-black z-40 hidden flex-col items-center justify-center space-y-8 nav-font text-2xl">
+        <button onclick="nav('home'); toggleMenu()">Overview</button>
+        <button onclick="nav('journey'); toggleMenu()">The Journey</button>
+        <button onclick="nav('themes'); toggleMenu()">Themes</button>
+        <button onclick="nav('study'); toggleMenu()">Study Hub</button>
+        <button onclick="toggleMenu()" class="text-gold pt-10">Close</button>
+    </div>
+
+    <!-- SECTIONS -->
+    <main>
+        
+        <!-- HOME / HERO -->
+        <section id="home" class="active hero-bg flex flex-col items-center justify-center text-center">
+            <div class="max-w-3xl px-6">
+                <h1 class="text-5xl md:text-8xl font-black mb-6 text-white drop-shadow-2xl">THE FIRST HERO</h1>
+                <p class="text-xl md:text-2xl text-gold italic mb-10 leading-relaxed font-light">
+                    "I will teach about him who experienced all things, the king who knew the secret, who discovered the hidden."
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button onclick="nav('journey')" class="px-10 py-4 bg-gold text-black font-bold nav-font hover:bg-white transition duration-300">Begin Quest</button>
+                    <button onclick="nav('study')" class="px-10 py-4 border-2 border-gold text-gold font-bold nav-font hover:bg-gold hover:text-black transition duration-300">Study Guide</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- HERO'S JOURNEY MAP -->
+        <section id="journey" class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-gold mb-4 uppercase">The Monomyth</h2>
+                <p class="text-gray-400">Mapping Gilgamesh's transformation across 4,000 years.</p>
+            </div>
+
+            <div class="relative space-y-12 before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-gold before:to-transparent">
+                
+                <!-- Stage 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center step-circle text-gold font-bold bg-clay">1</div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-clay p-6 rounded-xl border border-white/5 shadow-xl">
+                        <h3 class="text-gold font-bold mb-2 uppercase">Departure: Uruk</h3>
+                        <p class="text-sm text-gray-400 italic">Ordinary World & Call to Adventure</p>
+                        <p class="mt-3 text-sm leading-relaxed">Gilgamesh, the tyrant king, is challenged by Enkidu. Their battle leads to a friendship that sparks the quest to the Cedar Forest for fame and legacy.</p>
+                    </div>
+                </div>
+
+                <!-- Stage 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center step-circle text-gold font-bold bg-clay">2</div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-clay p-6 rounded-xl border border-white/5 shadow-xl">
+                        <h3 class="text-gold font-bold mb-2 uppercase">Initiation: The Road of Trials</h3>
+                        <p class="text-sm text-gray-400 italic">Trials, Allies, and Enemies</p>
+                        <p class="mt-3 text-sm leading-relaxed">Defeating Humbaba and the Bull of Heaven. The turning point comes with the death of Enkidu, forcing Gilgamesh to face his own mortality.</p>
+                    </div>
+                </div>
+
+                <!-- Stage 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center step-circle text-gold font-bold bg-clay">3</div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-clay p-6 rounded-xl border border-white/5 shadow-xl">
+                        <h3 class="text-gold font-bold mb-2 uppercase">The Abyss: The Secret of Life</h3>
+                        <p class="text-sm text-gray-400 italic">The Ordeal</p>
+                        <p class="mt-3 text-sm leading-relaxed">Gilgamesh crosses the Waters of Death to find Utnapishtim. He fails the test of staying awake, losing his chance at literal immortality.</p>
+                    </div>
+                </div>
+
+                <!-- Stage 4 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center step-circle text-gold font-bold bg-clay">4</div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-clay p-6 rounded-xl border border-white/5 shadow-xl">
+                        <h3 class="text-gold font-bold mb-2 uppercase">Return: The Stone Tablets</h3>
+                        <p class="text-sm text-gray-400 italic">Master of Two Worlds</p>
+                        <p class="mt-3 text-sm leading-relaxed">He returns to Uruk, accepts his humanity, and carves his journey on stone. His "immortality" is found in his city and his story.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- THEMES -->
+        <section id="themes" class="max-w-6xl mx-auto">
+            <h2 class="text-4xl text-gold mb-16 text-center uppercase">Universal Themes</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-clay p-8 border-t-4 border-gold hover:bg-clay/80 transition cursor-default">
+                    <h3 class="text-xl text-gold mb-6 nav-font uppercase">The Search for Fame</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">In the ancient world, name-immortality was the only way to live forever. Gilgamesh proves that deeds live longer than the physical body.</p>
+                </div>
+                <div class="bg-clay p-8 border-t-4 border-gold hover:bg-clay/80 transition cursor-default">
+                    <h3 class="text-xl text-gold mb-6 nav-font uppercase">The Bond of Friendship</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Enkidu's transformation and death humanize Gilgamesh. The story suggests that we are shaped by our connections to others.</p>
+                </div>
+                <div class="bg-clay p-8 border-t-4 border-gold hover:bg-clay/80 transition cursor-default">
+                    <h3 class="text-xl text-gold mb-6 nav-font uppercase">Human vs. Divine</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Despite being 2/3rds god, Gilgamesh cannot escape death. This highlights the inherent tragedy and beauty of the human condition.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDY HUB -->
+        <section id="study" class="max-w-6xl mx-auto">
+            <h2 class="text-4xl text-gold mb-12 text-center uppercase">Student Study Hub</h2>
+            
+            <!-- Flashcards -->
+            <div class="mb-20">
+                <h3 class="text-2xl text-white mb-8 border-b border-gold/20 pb-2 nav-font">Terminology Flashcards</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="flash-grid">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+
+            <!-- Quiz -->
+            <div class="bg-clay/50 p-8 rounded-3xl border border-gold/10">
+                <div id="quiz-container" class="max-w-2xl mx-auto">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 border-t border-gold/10 bg-black text-center text-gray-600">
+        <p class="nav-font text-gold mb-2 uppercase tracking-widest">Ancient Uruk - 2100 B.C.</p>
+        <p class="text-xs">Optimized for Academic Review & Discovery</p>
+    </footer>
+
+    <script>
+        // Navigation Logic
+        function nav(sectionId) {
+            document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            window.scrollTo(0,0);
+        }
+
+        function toggleMenu() {
+            document.getElementById('mobile-nav').classList.toggle('hidden');
+            document.getElementById('mobile-nav').classList.toggle('flex');
+        }
+
+        // Flashcard Data
+        const cards = [
+            { t: "Cuneiform", d: "Wedge-shaped writing used in ancient Sumeria, written on clay tablets." },
+            { t: "The Cedar Forest", d: "The home of Humbaba; Gilgamesh and Enkidu conquer it for glory." },
+            { t: "Siduri", d: "The tavern keeper who advises Gilgamesh to enjoy life while he can." },
+            { t: "Utnapishtim", d: "The survivor of the Great Flood who was granted immortality by the gods." },
+            { t: "Bull of Heaven", d: "Sent by Ishtar to destroy Uruk after Gilgamesh rejects her." },
+            { t: "Ninsun", d: "The goddess and mother of Gilgamesh, known for her wisdom." }
+        ];
+
+        const grid = document.getElementById('flash-grid');
+        cards.forEach(card => {
+            const div = document.createElement('div');
+            div.className = 'card-container';
+            div.innerHTML = `
+                <div class="card-inner">
+                    <div class="card-face card-front nav-font uppercase">${card.t}</div>
+                    <div class="card-face card-back text-sm leading-relaxed">${card.d}</div>
+                </div>
+            `;
+            div.onclick = () => div.classList.toggle('flipped');
+            grid.appendChild(div);
+        });
+
+        // Quiz Logic
+        const questions = [
+            {
+                q: "What was the 'sleep test' given to Gilgamesh by Utnapishtim?",
+                a: ["Sleep for 6 days and 7 nights", "Stay awake for 6 days and 7 nights", "Sleep inside a tomb", "Wake the ferryman"],
+                c: 1
+            },
+            {
+                q: "What is the only type of immortality Gilgamesh eventually achieves?",
+                a: ["Physical eternal life", "Resurrection from death", "Fame through deeds and his story", "He becomes a god"],
+                c: 2
+            },
+            {
+                q: "How was Enkidu different from Gilgamesh at first?",
+                a: ["He was much weaker", "He was purely divine", "He was a wild man living with animals", "He was a king of another city"],
+                c: 2
+            }
+        ];
+
+        let currentQ = 0;
+        const qBox = document.getElementById('quiz-container');
+
+        function renderQuiz() {
+            if (currentQ >= questions.length) {
+                qBox.innerHTML = `
+                    <div class="text-center py-10">
+                        <h4 class="text-3xl text-gold mb-4 nav-font">Master of Uruk!</h4>
+                        <p class="mb-6">You have successfully reviewed the epic.</p>
+                        <button onclick="currentQ=0; renderQuiz()" class="text-gold underline font-bold">Try Again</button>
+                    </div>
+                `;
+                return;
+            }
+            const q = questions[currentQ];
+            qBox.innerHTML = `
+                <div class="mb-8">
+                    <p class="text-gold text-xs font-bold uppercase tracking-widest mb-2">Question ${currentQ + 1} of ${questions.length}</p>
+                    <h4 class="text-xl md:text-2xl font-bold">${q.q}</h4>
+                </div>
+                <div class="space-y-4">
+                    ${q.a.map((ans, i) => `
+                        <button onclick="check(${i})" class="w-full text-left p-5 border border-gold/20 rounded-xl hover:bg-gold/10 transition flex justify-between group">
+                            <span>${ans}</span>
+                            <span class="opacity-0 group-hover:opacity-100 text-gold">→</span>
+                        </button>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        function check(idx) {
+            if (idx === questions[currentQ].c) {
+                currentQ++;
+                renderQuiz();
+            } else {
+                const btns = qBox.querySelectorAll('button');
+                btns[idx].style.borderColor = '#991b1b';
+                btns[idx].style.backgroundColor = 'rgba(153, 27, 27, 0.1)';
+            }
+        }
+
+        renderQuiz();
+    </script>
+</body>
+</html>
